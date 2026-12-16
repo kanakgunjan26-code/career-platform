@@ -1,0 +1,8 @@
+.env
+var/
+dist/
+__pycache__/
+*.pyc
+data/job_sources.json
+.venv/
+.venv/

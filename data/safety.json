@@ -1,0 +1,32 @@
+{
+  "job_scams": {
+    "title": "Spot job and admission scams",
+    "red_flags": [
+      "Anyone asks you to pay a fee to get a job, interview, visa or offer letter.",
+      "The offer arrives by chat message or personal email, with no real interview.",
+      "Salary or benefits sound far too good for the role.",
+      "The company has no verifiable website, address or official email domain.",
+      "You are pushed to decide or pay in a hurry, or told to keep it secret.",
+      "You are asked to send passport, bank or card details early in the process.",
+      "A consultancy guarantees admission, a visa or a job."
+    ],
+    "do": [
+      "Apply only through the employer's official careers page or an official government portal.",
+      "Check the company's domain and call or email using details from its official site.",
+      "For overseas jobs, check the agent against official government sources before paying anything.",
+      "Never pay for a job. Genuine employers do not charge candidates.",
+      "Keep copies of every document and message."
+    ],
+    "report": "If you have been defrauded online, report it at cybercrime.gov.in or call 1930. You can also report listings to us."
+  },
+  "child_safety": {
+    "title": "Safety for students under 18",
+    "points": [
+      "Do not share your phone number, address, school name or photos with strangers online.",
+      "Involve a parent or guardian when contacting tutors, institutions or employers.",
+      "This service does not collect personal data from users who say they are under 18, and it does not offer saving or alerts to them.",
+      "If someone makes you feel unsafe, tell a trusted adult. In India you can call Childline on 1098."
+    ]
+  },
+  "verification_note": "This platform checks sources and shows a last-verified date. That is not a guarantee of quality, an admission or a job. Always confirm important details on the official site."
+}

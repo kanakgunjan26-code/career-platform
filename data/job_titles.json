@@ -1,0 +1,72 @@
+{
+  "categories": [
+    {"id":"it","name":"IT and digital","titles":[
+      {"title":"Software Engineer","aliases":["software developer","developer","programmer","sde","full stack","fullstack","backend","frontend","web developer","application developer"]},
+      {"title":"Data Analyst","aliases":["business analyst data","analytics","bi analyst","reporting analyst","data scientist","data engineer"]},
+      {"title":"QA / Test Engineer","aliases":["qa","tester","test engineer","quality assurance","sdet","automation tester"]},
+      {"title":"Cloud / DevOps Engineer","aliases":["devops","cloud engineer","site reliability","sre","systems engineer","sysadmin"]},
+      {"title":"Cybersecurity Analyst","aliases":["security analyst","infosec","soc analyst","security engineer"]},
+      {"title":"IT Support","aliases":["technical support","help desk","helpdesk","desktop support","support engineer"]},
+      {"title":"Product / Project Manager (IT)","aliases":["product manager","project manager","scrum master","program manager"]},
+      {"title":"UI/UX Designer","aliases":["ux designer","ui designer","product designer","interaction designer"]},
+      {"title":"Digital Marketing","aliases":["seo","social media","performance marketing","content marketer","growth"]}]},
+    {"id":"manufacturing","name":"Manufacturing","titles":[
+      {"title":"Production Engineer","aliases":["production supervisor","production executive","manufacturing engineer","line supervisor"]},
+      {"title":"Quality Engineer","aliases":["quality inspector","qc","quality control","quality assurance engineer","qa engineer manufacturing"]},
+      {"title":"Maintenance Technician","aliases":["maintenance engineer","plant maintenance","mechanic","service technician"]},
+      {"title":"CNC Operator / Machinist","aliases":["cnc","machinist","vmc operator","turner","milling operator"]},
+      {"title":"Supply Chain Executive","aliases":["supply chain","procurement","purchase executive","logistics executive","stores"]},
+      {"title":"Safety Officer","aliases":["ehs","hse","safety engineer","safety supervisor","fire and safety"]},
+      {"title":"Plant Operator","aliases":["operator","machine operator","process operator","shop floor"]}]},
+    {"id":"electrical","name":"Electrical and electronics","titles":[
+      {"title":"Electrical Engineer","aliases":["electrical design","power engineer","electrical supervisor","substation engineer"]},
+      {"title":"Electrician","aliases":["wireman","electrical technician","lineman","house wiring"]},
+      {"title":"Electronics Engineer","aliases":["electronics technician","pcb","hardware engineer","hardware design"]},
+      {"title":"Embedded Engineer","aliases":["embedded software","firmware","iot engineer","microcontroller"]},
+      {"title":"PLC / SCADA Engineer","aliases":["plc","scada","automation engineer","instrumentation engineer","control engineer"]},
+      {"title":"Field Service Engineer","aliases":["field engineer","service engineer","installation engineer","commissioning engineer"]}]},
+    {"id":"civil","name":"Civil and construction","titles":[
+      {"title":"Site Engineer","aliases":["civil engineer","site supervisor","execution engineer","project engineer civil"]},
+      {"title":"Planning Engineer","aliases":["project planner","planning","scheduling engineer","primavera"]},
+      {"title":"Quantity Surveyor","aliases":["qs","estimation engineer","estimator","billing engineer","quantity surveying"]},
+      {"title":"BIM / CAD Engineer","aliases":["bim","revit","autocad","cad draftsman","draughtsman","drafter"]},
+      {"title":"Surveyor","aliases":["land surveyor","total station","survey engineer"]},
+      {"title":"Construction Project Manager","aliases":["project manager construction","construction manager","site manager"]}]},
+    {"id":"mechanical","name":"Mechanical and automotive","titles":[
+      {"title":"Mechanical Design Engineer","aliases":["design engineer","cad cae","product design engineer","solidworks","catia"]},
+      {"title":"Automotive Service Technician","aliases":["automobile technician","service advisor","vehicle technician","auto mechanic"]},
+      {"title":"Testing Engineer","aliases":["test engineer mechanical","validation engineer","nvh","durability"]},
+      {"title":"Manufacturing Quality (Auto)","aliases":["quality engineer automotive","supplier quality","incoming quality"]},
+      {"title":"HVAC / Refrigeration Technician","aliases":["hvac","refrigeration","air conditioning technician","rac technician"]},
+      {"title":"Welder / Fabricator","aliases":["welder","fabricator","fitter","sheet metal"]}]},
+    {"id":"healthcare","name":"Healthcare and life sciences","titles":[
+      {"title":"Nurse","aliases":["staff nurse","registered nurse","gnm","bsc nursing","nursing"]},
+      {"title":"Lab Technician","aliases":["lab technologist","medical lab","phlebotomist","pathology technician"]},
+      {"title":"Pharmacist","aliases":["pharmacy","clinical pharmacist","drug inspector"]},
+      {"title":"Physiotherapist","aliases":["physio","rehabilitation","occupational therapist"]},
+      {"title":"Clinical Research","aliases":["clinical research associate","cra","pharmacovigilance","regulatory affairs"]},
+      {"title":"Healthcare Administration","aliases":["hospital administrator","medical coder","medical records","patient coordinator","front office hospital"]}]},
+    {"id":"business","name":"Business and services","titles":[
+      {"title":"Accountant","aliases":["accounts executive","accounting","bookkeeper","finance executive","accounts assistant","tax"]},
+      {"title":"Sales Executive","aliases":["sales","business development","bdm","bde","relationship manager","inside sales"]},
+      {"title":"HR Executive","aliases":["human resources","hr generalist","recruiter","talent acquisition","payroll"]},
+      {"title":"Customer Support","aliases":["customer service","customer success","call centre","bpo","support executive"]},
+      {"title":"Operations Executive","aliases":["operations","operations manager","process executive","back office"]},
+      {"title":"Logistics Executive","aliases":["logistics","warehouse","dispatch","fleet","transport coordinator"]},
+      {"title":"Hospitality Staff","aliases":["hotel","front desk","chef","cook","waiter","housekeeping","restaurant"]},
+      {"title":"Retail Associate","aliases":["retail","store executive","sales associate","cashier","store manager"]},
+      {"title":"Teacher / Trainer","aliases":["teacher","tutor","trainer","lecturer","instructor","faculty"]}]},
+    {"id":"creative","name":"Creative and communication","titles":[
+      {"title":"Graphic Designer","aliases":["visual designer","designer","illustrator","creative designer"]},
+      {"title":"Video Editor","aliases":["video editing","motion graphics","animator","animation","videographer"]},
+      {"title":"Content Writer","aliases":["copywriter","writer","technical writer","editor","journalist","content creator"]},
+      {"title":"Photographer","aliases":["photography","photo editor"]},
+      {"title":"Communications Executive","aliases":["pr executive","public relations","corporate communications","social media executive"]}]}
+  ],
+  "emp_types": [["permanent","Full-time / permanent"],["part_time","Part-time"],["contract","Contract"],["contract_to_hire","Contract-to-hire"],["temporary","Temporary"],["internship","Internship"],["apprenticeship","Apprenticeship"],["freelance","Freelance / gig"]],
+  "work_modes": [["onsite","On-site"],["hybrid","Hybrid"],["remote","Remote"]],
+  "exp_levels": [["fresher","Fresher (0-1 year)"],["junior","1-3 years"],["mid","3-6 years"],["senior","6+ years"],["any","Open to all levels"]],
+  "availability": [["now","Immediately"],["30d","Within 30 days"],["90d","Within 1-3 months"],["exploring","Just exploring"]],
+  "intl": [["india_only","India only"],["country_restricted","Specific countries only"],["open_international","Open to international applicants"]],
+  "support": [["none","None stated"],["visa","Visa sponsorship offered"],["relocation","Relocation support offered"],["both","Visa sponsorship and relocation"]]
+}

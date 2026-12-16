@@ -1,0 +1,49 @@
+{
+  "after10": {
+    "title": "After Class 10: your main routes",
+    "intro": "Class 10 is a choice point, not a final decision. Many routes let you move or upgrade later. Eligibility, subject combinations and admission rules depend on your board, state and school, so confirm each route with the official body.",
+    "routes": [
+      {"id":"science","name":"Class 11-12 Science","who":"Students who enjoy maths, physics, chemistry, biology or computing.","leads_to":"Engineering, medicine and health, pure science and research, architecture, design, many professional routes.","check":["Subject combinations your school offers","Board rules for your combination","Whether you need maths, biology or both for your target courses"]},
+      {"id":"commerce","name":"Class 11-12 Commerce","who":"Students interested in business, accounting, economics or finance.","leads_to":"BCom, BBA, economics, CA / CMA / CS, finance, management, law and many others.","check":["Whether you want maths with commerce","Foundation-level entry routes for professional bodies","Bridge options to other fields later"]},
+      {"id":"humanities","name":"Class 11-12 Humanities / Arts","who":"Students interested in people, society, language, history, law or creative work.","leads_to":"BA, psychology, sociology, political science, economics, law, journalism, design, public policy, civil services preparation.","check":["Subject combinations available","Which entrance tests suit your target courses","Skills to build alongside school"]},
+      {"id":"polytechnic","name":"Polytechnic diploma","who":"Students who prefer hands-on technical learning and an earlier route to work or later degree entry.","leads_to":"Technician and junior engineer roles, or lateral entry into degree programmes where available.","check":["Eligibility and state admission process","Whether lateral entry to a degree is accepted by your target institutions","Accreditation of the institute"]},
+      {"id":"iti","name":"ITI and trade programmes","who":"Students who want skilled trade careers such as electrician, fitter, machinist, electronics mechanic, welder or refrigeration and air-conditioning technician.","leads_to":"Skilled trade work, apprenticeships and further upskilling.","check":["Trade duration and eligibility","Apprenticeship options after the course","Recognition of the certificate"]},
+      {"id":"skill","name":"Skill, sector and apprenticeship routes","who":"Students who want recognised certificates or on-the-job learning.","leads_to":"Entry-level work in the sector, further certification, or later formal education.","check":["Whether the certificate is recognised, not just a completion certificate","Placement and apprenticeship terms","Total cost"]},
+      {"id":"specialised","name":"Creative, design, hospitality, sports and media routes","who":"Students with a clear interest in a specialised field.","leads_to":"Diplomas and programmes in those fields, where entry requirements permit.","check":["Portfolio, audition or trial requirements","Age and eligibility rules","Recognition of the qualification"]}
+    ]
+  },
+  "after12": {
+    "title": "After Class 12: your main routes",
+    "intro": "JEE and NEET are important but are not the only routes. The right option depends on your subjects, marks, eligibility, the institution and the current admission rules.",
+    "routes": [
+      {"id":"engineering","name":"Engineering and technology","examples":"BTech/BE, BCA, BSc, diploma-to-degree pathways","note":"Depends on subject eligibility. Entry may be by national, state or institution-specific tests."},
+      {"id":"medicine-health","name":"Medicine and health","examples":"MBBS, BDS, AYUSH, nursing, pharmacy, physiotherapy, allied health","note":"These are regulated programmes with their own admission rules. Check the relevant council or authority."},
+      {"id":"commerce-finance","name":"Commerce and finance","examples":"BCom, economics, accounting, CA, CMA, CS, actuarial studies, finance and business programmes","note":"Some professional courses are entered through the professional body, not a university."},
+      {"id":"humanities","name":"Humanities and social sciences","examples":"BA, psychology, sociology, political science, economics, law, public policy","note":"Many universities admit by CUET or merit. Check each university."},
+      {"id":"design-creative","name":"Design, architecture and creative fields","examples":"Design degrees, architecture, fine arts, animation, fashion, media, portfolio-based programmes","note":"Portfolio, audition or aptitude tests are common."},
+      {"id":"management-hospitality","name":"Management and hospitality","examples":"BBA, hotel management, tourism, event management","note":"Entry may be through institute tests or CUET."},
+      {"id":"science-research","name":"Science and research","examples":"BSc, integrated science programmes, mathematics, statistics, biotechnology, physics, chemistry","note":"Integrated and research-oriented routes exist. Check eligibility and test requirements."},
+      {"id":"vocational","name":"Vocational and applied programmes","examples":"B.Voc, diplomas, apprenticeships, industry-linked qualifications","note":"Check recognition and progression options."}
+    ]
+  },
+  "homeschool": {
+    "title": "Homeschooling and open schooling in India",
+    "body": [
+      "Homeschooling means a family chooses to organise a child's learning at home instead of through a regular school. The legal position in India is not uniform and depends on how it is arranged, so check with the relevant authority.",
+      "Homeschooling on its own does not give a recognised board certificate. Recognised open-schooling routes such as NIOS can lead to a certificate. Check eligibility, subjects, assessment and how the certificate is accepted by your target institutions.",
+      "Keep learning records: what was taught, samples of work and assessment results. These help if you later move to a school or apply to a programme.",
+      "Get advice from the relevant board or authority before you decide, particularly for children approaching Class 9-12."
+    ],
+    "official_links": [{"name":"NIOS (National Institute of Open Schooling)","url":"https://www.nios.ac.in"}]
+  },
+  "parents": {
+    "title": "Guidance for parents and families",
+    "points": [
+      "Explore interests; do not push a final career choice early. Interests change as children try new things.",
+      "Treat any online quiz or assessment as one input. It is not a diagnosis, a label or a prediction.",
+      "Compare options by duration, total cost, entry route, recognition and where graduates actually end up.",
+      "Ask institutions for written fee structures, refund rules and placement or progression data.",
+      "Where a child has additional learning needs, speak to qualified counsellors or relevant professionals."
+    ]
+  }
+}

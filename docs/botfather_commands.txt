@@ -1,0 +1,25 @@
+menu - Main menu
+quiz - Explore careers (exploratory quiz)
+pathways - After Class 10 / 12, homeschooling, parents
+exams - Entrance exams beyond JEE and NEET
+skills - Skill and language learning paths
+countries - Study abroad checklists
+funding - Costs, loans and scholarships
+jobs - Official job and apprenticeship portals
+safety - Scam and safety guide
+saved - Your saved items (adults, opt-in)
+alerts - Exam alerts on or off (adults, opt-in)
+mydata - See what is stored about you
+deleteme - Erase everything stored about you
+privacy - How your data is handled
+report - Report a wrong fact or suspicious listing
+help - List commands
+jobs - Browse jobs (try: /jobs remote python fresher)
+profile - Candidate profile (adults, optional)
+matches - Jobs that fit your profile
+recruiter - Employers: register, post jobs, find candidates
+postjob - Employers: post a job
+myjobs - Employers: close or renew your jobs
+resume - Free resume checker (nothing is saved)
+coverletter - Cover letter maker
+latest - Newest job openings with how to apply

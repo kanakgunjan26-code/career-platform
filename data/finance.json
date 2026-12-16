@@ -1,0 +1,20 @@
+{
+  "cost_items": ["Tuition (annual or total programme)","Accommodation","Food","Transport","Health insurance","Books and materials","Deposits and application fees","Visa and test fees","Travel","Emergency fund and currency buffer"],
+  "glossary": [
+    {"term":"Secured loan","meaning":"A loan backed by collateral, such as property or a fixed deposit. Often has a lower interest rate but puts the asset at risk."},
+    {"term":"Unsecured loan","meaning":"A loan without collateral. Limits and rates depend on the lender, the course and the institution."},
+    {"term":"Co-borrower (co-applicant)","meaning":"Usually a parent or guardian who shares responsibility for repayment."},
+    {"term":"Collateral","meaning":"An asset pledged to the lender as security."},
+    {"term":"Margin money","meaning":"The share of the cost you or your family must pay upfront."},
+    {"term":"Interest rate","meaning":"The yearly cost of borrowing. It may be fixed or floating. Compare the full cost, not only the rate."},
+    {"term":"Processing fee","meaning":"A one-time charge by the lender when the loan is sanctioned."},
+    {"term":"Moratorium","meaning":"A period during and after study when you may not need to pay full instalments. Interest may still build up."},
+    {"term":"Repayment period","meaning":"How long you have to repay after the moratorium."},
+    {"term":"Required documents","meaning":"Typically admission proof, identity and address proof, academic records, income and collateral documents of the co-borrower, and a cost estimate. Check each lender."}
+  ],
+  "links": [
+    {"name":"Vidya Lakshmi portal","url":"https://www.vidyalakshmi.co.in","what":"Government portal to find bank education loans and schemes."},
+    {"name":"National Scholarship Portal","url":"https://scholarships.gov.in","what":"Central and state scholarship schemes."}
+  ],
+  "disclaimer": "This platform gives general information. It is not a bank, lender or loan agent. It does not take loan applications and cannot promise approval. Always read the lender's terms and check the full cost."
+}

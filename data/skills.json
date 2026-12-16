@@ -1,0 +1,106 @@
+[
+  {"id":"python","name":"Python","category":"Programming and IT","summary":"A beginner-friendly programming language used in automation, data analysis, web development and AI/ML foundations.","prerequisites":"None. Basic English reading and a computer or phone with internet access.","effort":"Indicative: about 3 to 5 months at 5 hours a week to reach a usable beginner level.","steps":[
+    {"title":"Foundations","detail":"What programming is, setting up or using a beginner-friendly Python environment, variables, data types, input and output."},
+    {"title":"Core concepts","detail":"Conditions, loops, functions, lists, dictionaries, files and error handling."},
+    {"title":"Practice","detail":"Small exercises, quizzes and mini-projects."},
+    {"title":"Choose a direction","detail":"Automation, data analysis, web development, AI/ML foundations or scripting."},
+    {"title":"Build evidence","detail":"Portfolio projects, a Git repository, a short explanation of each project and a skills-based resume entry."},
+    {"title":"Find next steps","detail":"Internships, beginner projects, communities, further courses and relevant jobs."}],
+   "resources":[
+    {"name":"freeCodeCamp","url":"https://www.freecodecamp.org","cost":"Free","type":"Course and practice","language":"English","note":"Check which certifications are offered and their terms."},
+    {"name":"CS50 (Harvard)","url":"https://cs50.harvard.edu","cost":"Free to learn; certificates may differ","type":"Course","language":"English","note":"Check certificate terms on the provider page."},
+    {"name":"NPTEL","url":"https://nptel.ac.in","cost":"Free to learn; exam and certificate have fees","type":"University-style course","language":"English","note":"Certificate requires registering for the exam."},
+    {"name":"Microsoft Learn","url":"https://learn.microsoft.com","cost":"Free","type":"Learning paths","language":"English","note":"Search for Python learning paths."}],
+   "projects":["Automate renaming files in a folder","Write a budget tracker that reads a CSV","Build a simple quiz game","Scrape your own data from a file you own and chart it"],
+   "certificate_note":"A completion certificate is not an accredited credential. Employers usually value projects and demonstrated skills."},
+  {"id":"sql","name":"SQL and databases","category":"Programming and IT","summary":"The standard language for reading and analysing data stored in databases. Used in analytics, software and business roles.","prerequisites":"Comfort with spreadsheets helps.","effort":"Indicative: 6 to 10 weeks at 4 to 5 hours a week for a working level.","steps":[
+    {"title":"Tables and queries","detail":"What a table is; SELECT, WHERE, ORDER BY, LIMIT."},
+    {"title":"Combine and summarise","detail":"JOINs, GROUP BY, aggregates."},
+    {"title":"Practise on real questions","detail":"Answer business questions on sample data."},
+    {"title":"Show your work","detail":"Publish a few queries with explanations in a portfolio."}],
+   "resources":[
+    {"name":"freeCodeCamp","url":"https://www.freecodecamp.org","cost":"Free","type":"Course and practice","language":"English","note":"Search for relational database material."},
+    {"name":"Microsoft Learn","url":"https://learn.microsoft.com","cost":"Free","type":"Learning paths","language":"English","note":"Search for SQL and data fundamentals."},
+    {"name":"Khan Academy","url":"https://www.khanacademy.org","cost":"Free","type":"Lessons","language":"English","note":"Search for SQL basics."}],
+   "projects":["Analyse a public dataset with 10 questions","Design a small library database","Write a report of top customers from sample data"],
+   "certificate_note":"Check what a course certificate means. Demonstrated query skills matter more."},
+  {"id":"excel","name":"Excel and data basics","category":"Business and finance","summary":"Spreadsheet skills used in almost every office job: formulas, tables, charts and simple analysis.","prerequisites":"None.","effort":"Indicative: 4 to 6 weeks at 3 to 4 hours a week.","steps":[
+    {"title":"Basics","detail":"Cells, formulas, formatting, sorting and filtering."},
+    {"title":"Core functions","detail":"SUM, IF, lookup functions, text and date functions."},
+    {"title":"Analysis","detail":"Pivot tables and charts."},
+    {"title":"Apply","detail":"Build a budget, a tracker and a small report from raw data."}],
+   "resources":[
+    {"name":"Microsoft Learn","url":"https://learn.microsoft.com","cost":"Free","type":"Learning paths","language":"English","note":"Search for Excel training."},
+    {"name":"Khan Academy","url":"https://www.khanacademy.org","cost":"Free","type":"Lessons","language":"English","note":"Useful for the maths behind the analysis."}],
+   "projects":["Monthly household budget","A sales tracker with a summary chart","Clean and analyse a messy data file"],
+   "certificate_note":"Employers often test skills directly. Keep sample files you can show."},
+  {"id":"webdev","name":"Web development","category":"Programming and IT","summary":"Building websites and web apps with HTML, CSS and JavaScript.","prerequisites":"None.","effort":"Indicative: 4 to 6 months at 5 hours a week.","steps":[
+    {"title":"HTML and CSS","detail":"Structure and style pages; make them responsive."},
+    {"title":"JavaScript","detail":"Variables, functions, the DOM, events."},
+    {"title":"Projects","detail":"A personal site, a small app, a form that works."},
+    {"title":"Publish","detail":"Put it on a free host such as GitHub Pages and share the link."}],
+   "resources":[
+    {"name":"freeCodeCamp","url":"https://www.freecodecamp.org","cost":"Free","type":"Course and practice","language":"English","note":"Responsive web design and JavaScript material."},
+    {"name":"CS50 (Harvard)","url":"https://cs50.harvard.edu","cost":"Free to learn","type":"Course","language":"English","note":"Check certificate terms."}],
+   "projects":["Portfolio page","Calculator","A small quiz app"],
+   "certificate_note":"A live project link and public code repository often matter more than a certificate."},
+  {"id":"iti-trades","name":"ITI and skilled trades","category":"Manufacturing and trades","summary":"Hands-on trades such as electrician, fitter, machinist, welder, electronics mechanic and refrigeration technician.","prerequisites":"Varies by trade. Check eligibility for the trade you want.","effort":"Varies by trade and programme length.","steps":[
+    {"title":"Pick a trade","detail":"Visit a workshop or ITI and talk to people doing the work."},
+    {"title":"Check eligibility and recognition","detail":"Confirm the institute is recognised and the certificate is accepted by employers."},
+    {"title":"Train","detail":"Complete the programme including practical hours."},
+    {"title":"Apprenticeship","detail":"Look for apprenticeship opportunities to earn while you learn."},
+    {"title":"Upskill","detail":"Add safety, PLC, CNC or other certificates as your work needs."}],
+   "resources":[
+    {"name":"Skill India Digital Hub","url":"https://www.skillindiadigital.gov.in","cost":"Varies","type":"Government skilling portal","language":"English and others","note":"Check each programme's terms."},
+    {"name":"Apprenticeship India","url":"https://www.apprenticeshipindia.gov.in","cost":"Free to use","type":"Government apprenticeship portal","language":"English","note":"Employers register opportunities."}],
+   "projects":["Keep a skills log with photos and supervisor sign-offs"],
+   "certificate_note":"Check whether the certificate is government-recognised and what level it is."},
+  {"id":"german","name":"German","category":"Languages","summary":"Useful for study and work in Germany, Austria and Switzerland. Many public universities teach in German or require German for admission.","prerequisites":"None.","effort":"Indicative: many learners need several months for each CEFR level (A1, A2, B1, B2). Time varies a lot with study hours.","steps":[
+    {"title":"A1-A2","detail":"Greetings, daily life, simple sentences. Build listening habits."},
+    {"title":"B1","detail":"Everyday conversations, simple texts. Often the first level needed for some pathways."},
+    {"title":"B2 and above","detail":"Academic and workplace language. Check what your target university requires."},
+    {"title":"Choose an exam","detail":"Recognised exams include Goethe-Institut exams, TestDaF and others. Check which one your university or authority accepts."}],
+   "resources":[
+    {"name":"Goethe-Institut","url":"https://www.goethe.de","cost":"Free resources; paid courses and exams","type":"Courses and exams","language":"English and German","note":"A recognised exam provider."},
+    {"name":"Deutsche Welle: Learn German","url":"https://learngerman.dw.com","cost":"Free","type":"Online course","language":"English and others","note":"Structured self-study."}],
+   "projects":["Write a short self-introduction and record it","Read a graded reader","Find a speaking partner"],
+   "certificate_note":"Only an exam from a recognised body counts as proof for admissions or visas. Check the exact exam your target accepts."},
+  {"id":"japanese","name":"Japanese","category":"Languages","summary":"Used for study and work in Japan. English-taught programmes exist, but daily life and many jobs need Japanese.","prerequisites":"None.","effort":"Indicative: depends greatly on study hours; kana alone takes weeks.","steps":[
+    {"title":"Kana and basics","detail":"Learn hiragana and katakana, greetings and daily phrases."},
+    {"title":"Foundations","detail":"Grammar patterns, basic kanji, listening."},
+    {"title":"Exam target","detail":"Consider JLPT levels for proof of proficiency; check what your target requires."},
+    {"title":"Practise","detail":"Speak with a tutor or exchange partner; use real material."}],
+   "resources":[
+    {"name":"Japan Foundation (Minato)","url":"https://minato-jf.jp","cost":"Free","type":"Online course","language":"English and others","note":"Structured, official."},
+    {"name":"NHK WORLD-JAPAN: Easy Japanese","url":"https://www3.nhk.or.jp/nhkworld/en/learnjapanese/","cost":"Free","type":"Lessons","language":"English","note":"Short lessons for beginners."},
+    {"name":"JLPT official site","url":"https://www.jlpt.jp","cost":"Exam fee","type":"Exam information","language":"English and Japanese","note":"Check test dates and centres."}],
+   "projects":["Write a short self-introduction","Read a simple news article in easy Japanese"],
+   "certificate_note":"JLPT is a recognised proficiency exam. Course completion badges are not the same."},
+  {"id":"french","name":"French","category":"Languages","summary":"Used in France, parts of Canada, Switzerland, Belgium and many countries in Africa.","prerequisites":"None.","effort":"Indicative: varies with study hours.","steps":[
+    {"title":"A1-A2","detail":"Basic phrases and grammar."},
+    {"title":"B1-B2","detail":"Conversation and reading."},
+    {"title":"Exam","detail":"DELF and DALF are the recognised diplomas. Check what your target requires."}],
+   "resources":[
+    {"name":"TV5MONDE: Learn French","url":"https://apprendre.tv5monde.com","cost":"Free","type":"Lessons","language":"French and English","note":"Public broadcaster resource."},
+    {"name":"Institut francais","url":"https://www.institutfrancais.com","cost":"Varies","type":"Courses and exam information","language":"French and English","note":"Official cultural institute."}],
+   "projects":["Record a short introduction","Read a short graded story"],
+   "certificate_note":"DELF/DALF are recognised diplomas."},
+  {"id":"english","name":"English","category":"Languages","summary":"For study, work and migration. Choose the exam that matches your goal.","prerequisites":"None.","effort":"Indicative: varies; focus on regular practice.","steps":[
+    {"title":"Build the base","detail":"Vocabulary, grammar, daily listening and reading."},
+    {"title":"Choose your goal","detail":"Conversation, academic English, workplace English or exam preparation."},
+    {"title":"Exam","detail":"IELTS, TOEFL, PTE or others if required. Check what your target accepts."}],
+   "resources":[
+    {"name":"British Council LearnEnglish","url":"https://learnenglish.britishcouncil.org","cost":"Free resources","type":"Lessons","language":"English","note":"Official body."},
+    {"name":"BBC Learning English","url":"https://www.bbc.co.uk/learningenglish","cost":"Free","type":"Lessons","language":"English","note":"Public broadcaster."}],
+   "projects":["Write a weekly journal","Record a two-minute talk and review it"],
+   "certificate_note":"University and visa authorities accept specific tests only. Check the list."},
+  {"id":"mandarin","name":"Mandarin Chinese","category":"Languages","summary":"Used in China and Taiwan. HSK is the main proficiency test for Mandarin.","prerequisites":"None.","effort":"Indicative: pronunciation and tones take regular practice.","steps":[
+    {"title":"Pinyin and tones","detail":"Learn the sound system first."},
+    {"title":"Vocabulary and characters","detail":"Start with high-frequency words."},
+    {"title":"HSK","detail":"Check which level your target programme asks for."}],
+   "resources":[
+    {"name":"HSK official information","url":"https://www.chinesetest.cn","cost":"Exam fee","type":"Exam information","language":"English and Chinese","note":"Check the current address if it has changed."},
+    {"name":"University language centres","url":null,"cost":"Varies","type":"Courses","language":"Varies","note":"Look at university language centre pages near you."}],
+   "projects":["Introduce yourself in Mandarin","Practise tones with a tutor"],
+   "certificate_note":"HSK is the recognised proficiency exam."}
+]

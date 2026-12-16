@@ -1,0 +1,12 @@
+{
+  "jobs": [
+    {"name":"National Career Service (NCS)","url":"https://www.ncs.gov.in","what":"Government job-matching portal with listings, career counselling and skilling information."},
+    {"name":"Apprenticeship India","url":"https://www.apprenticeshipindia.gov.in","what":"Government portal where employers list apprenticeships and trainees register."},
+    {"name":"Skill India Digital Hub","url":"https://www.skillindiadigital.gov.in","what":"Government skilling and certification platform."},
+    {"name":"NSDC","url":"https://nsdcindia.org","what":"National Skill Development Corporation information and training partners."},
+    {"name":"eMigrate (Ministry of External Affairs)","url":"https://emigrate.gov.in","what":"Official portal for overseas employment. Check here before paying any agent for an overseas job."}
+  ],
+  "reporting": [
+    {"name":"National Cyber Crime Reporting Portal","url":"https://cybercrime.gov.in","what":"Report online fraud or cybercrime. The national helpline number is 1930."}
+  ]
+}

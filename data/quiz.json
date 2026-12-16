@@ -1,0 +1,39 @@
+{
+  "disclaimer": "This is an exploratory activity, not a validated test. It does not identify your ideal career. It only suggests fields worth exploring. Your interests will change as you try new things.",
+  "stage_map": {"class8_9":"school","class10":"school","class11_12":"senior","college":"adult","working":"adult"},
+  "stages": {
+    "class8_9":"Class 8-9","class10":"Class 10","class11_12":"Class 11-12 or diploma/ITI","college":"College student","working":"Working adult or returning learner"
+  },
+  "sets": {
+    "school": [
+      {"q":"On a free afternoon, which activity sounds most fun?","o":[["Building or fixing something with my hands","eng:2,tech:1"],["Drawing, making videos or writing stories","creative:2,edu_comm:1"],["Solving puzzles or games on a computer","tech:2,science:1"],["Helping a friend or organising a group activity","edu_comm:1,service:1,health:1"]]},
+      {"q":"A school project is announced. Which role do you pick?","o":[["The one who plans the schedule and budget","biz:2,service:1"],["The one who does the experiments or research","science:2,health:1"],["The one who designs the poster or presentation","creative:2"],["The one who speaks and explains to the class","edu_comm:2,law_social:1"]]},
+      {"q":"Which school subject do you enjoy exploring beyond the textbook?","o":[["Maths and computers","tech:2,science:1"],["Science and nature","science:2,health:1"],["Languages, history and civics","law_social:2,edu_comm:1"],["Art, music or crafts","creative:2"]]},
+      {"q":"You see a broken gadget at home. What do you do?","o":[["Open it and try to find the fault","eng:2,tech:1"],["Look up videos to learn how it works","tech:1,science:1,eng:1"],["Ask someone who can fix it and watch","service:1,edu_comm:1"],["Think of a better design for it","creative:1,eng:1"]]},
+      {"q":"Which type of person would you like to help most?","o":[["People who are unwell or hurt","health:2"],["People who need to learn something","edu_comm:2"],["People who have a problem to solve with tools or machines","eng:1,tech:1"],["People who want a good experience, like a trip or a meal","service:2"]]},
+      {"q":"Which sounds the most interesting to try for a day?","o":[["Running a small shop","biz:2,service:1"],["Visiting a hospital or lab","health:2,science:1"],["Visiting a workshop or factory","eng:2"],["Visiting a studio or newsroom","creative:1,edu_comm:1"]]},
+      {"q":"When you disagree with a rule, what do you tend to do?","o":[["Ask why it exists and argue my case","law_social:2"],["Look for facts or data about it","science:1,biz:1"],["Suggest a better way to do it","biz:1,tech:1,eng:1"],["Talk to others and try to find a middle path","edu_comm:1,law_social:1,service:1"]]},
+      {"q":"How do you like to learn something new?","o":[["Try it out and make mistakes","eng:1,creative:1,tech:1"],["Read and understand it deeply","science:1,law_social:1"],["Learn together with others","edu_comm:1,service:1"],["Follow a clear step-by-step plan","biz:1,health:1,tech:1"]]}
+    ],
+    "senior": [
+      {"q":"Which project would you enjoy most for a month?","o":[["Build a small app or automate a task","tech:2"],["Design and build a working model or circuit","eng:2,science:1"],["Run a survey and analyse the results","science:1,biz:1,law_social:1"],["Produce a short film or magazine","creative:2,edu_comm:1"]]},
+      {"q":"Which problem would you most like to work on?","o":[["Making healthcare more accessible","health:2"],["Making money and markets work better for ordinary people","biz:2,law_social:1"],["Making cities, buildings or machines safer and more efficient","eng:2"],["Making education and information easier to understand","edu_comm:2,tech:1"]]},
+      {"q":"Pick the work setting that suits you best.","o":[["Lab or research centre","science:2,health:1"],["Site, plant or workshop","eng:2"],["Office or remote with a computer","tech:2,biz:1"],["Studio, classroom, hotel or out with people","creative:1,edu_comm:1,service:2"]]},
+      {"q":"Which skill would you most like to be known for?","o":[["Finding patterns in data","tech:1,science:1,biz:1"],["Explaining complex things simply","edu_comm:2"],["Making things look and feel great","creative:2"],["Making fair and sound decisions","law_social:2,biz:1"]]},
+      {"q":"How comfortable are you with long study paths (5+ years) if the field fits you?","o":[["Very comfortable","health:2,science:2,law_social:1"],["Fine if there are practical parts along the way","eng:1,tech:1,biz:1"],["I prefer shorter routes to start working sooner","eng:1,service:2,creative:1"],["Not sure yet","edu_comm:1"]]},
+      {"q":"Which statement fits you best?","o":[["I like seeing a concrete result I built","eng:2,tech:1,creative:1"],["I like understanding why something happens","science:2"],["I like organising people and plans","biz:2,service:1"],["I like supporting people through hard moments","health:1,edu_comm:1,law_social:1"]]},
+      {"q":"A friend asks you to help them start a small online business. What do you take on?","o":[["The website and tools","tech:2"],["The branding and content","creative:2,edu_comm:1"],["The pricing and accounts","biz:2"],["The customers and delivery","service:2,biz:1"]]},
+      {"q":"Which would you be curious to try as a short internship?","o":[["A hospital or clinic","health:2"],["A software or data team","tech:2"],["A manufacturing plant or construction site","eng:2"],["A law office, NGO or policy group","law_social:2"]]}
+    ],
+    "adult": [
+      {"q":"Which kind of work gives you the most energy?","o":[["Analysing data or building systems","tech:2,science:1"],["Hands-on technical work","eng:2"],["Working with people one-on-one","health:1,edu_comm:1,service:1,law_social:1"],["Planning, selling or managing","biz:2,service:1"]]},
+      {"q":"If you changed career, which change appeals the most?","o":[["Moving into technology or data","tech:2"],["Moving into teaching, training or content","edu_comm:2"],["Moving into a skilled technical or trade role","eng:2"],["Starting my own small business or freelancing","biz:2,creative:1"]]},
+      {"q":"Which of your existing strengths would you most like to use?","o":[["Technical problem solving","tech:1,eng:1,science:1"],["Communicating and persuading","edu_comm:1,biz:1,law_social:1"],["Creative thinking","creative:2"],["Care and reliability","health:1,service:2"]]},
+      {"q":"How much time per week can you realistically put into learning something new?","o":[["Under 3 hours","service:1,biz:1"],["3 to 7 hours","tech:1,creative:1,biz:1"],["8 to 15 hours","tech:1,eng:1,science:1"],["More than 15 hours","health:1,science:1,law_social:1"]]},
+      {"q":"Which statement fits best?","o":[["I want a role with a clear certification path","health:1,eng:1,biz:1"],["I want to build a portfolio and let it speak","creative:1,tech:2"],["I want to be in research or deeper study","science:2,law_social:1"],["I want to work with customers or the public","service:2,edu_comm:1"]]},
+      {"q":"What matters most in your next role?","o":[["Stable income","biz:1,eng:1,health:1"],["Flexible or remote work","tech:1,creative:1,edu_comm:1"],["Meaningful impact","health:1,law_social:1,edu_comm:1"],["Fast growth","biz:1,tech:1,service:1"]]},
+      {"q":"Which small experiment would you try first?","o":[["A short online programming or data course","tech:2"],["A weekend workshop in a trade or technical skill","eng:2"],["Volunteering or shadowing someone in the field","health:1,law_social:1,edu_comm:1,service:1"],["A small freelance project","creative:1,biz:1,tech:1"]]},
+      {"q":"Which do you prefer?","o":[["Clear processes and rules","law_social:1,biz:1,health:1"],["Open-ended creative problems","creative:2,science:1"],["Practical problems with measurable results","eng:2,tech:1"],["People problems that need listening","edu_comm:1,service:1,health:1"]]}
+    ]
+  }
+}

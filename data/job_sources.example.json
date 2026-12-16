@@ -1,0 +1,9 @@
+[
+  {
+    "company": "Example Company",
+    "ats": "greenhouse",
+    "token": "examplecompany",
+    "employer_confirmed": false,
+    "permission": "Public Greenhouse job board intended for embedding. Reviewed terms on YYYY-MM-DD."
+  }
+]

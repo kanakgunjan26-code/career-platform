@@ -1,0 +1,13 @@
+[
+  {
+    "id": "example-institute-1",
+    "advertiser": "Example Training Institute",
+    "title": "Free demo class for AutoCAD",
+    "text": "Weekend batches in Pune. Book a free demo class on our website.",
+    "url": "https://example.com/autocad-demo",
+    "placements": ["site_jobs", "site_resume", "bot_latest"],
+    "starts": "2027-01-01",
+    "ends": "2027-01-31",
+    "reviewed": true
+  }
+]
